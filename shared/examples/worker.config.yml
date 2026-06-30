@@ -1,0 +1,5 @@
+controller_url: "http://controller:3000"
+worker_name: "office-node-01"
+api_key: "change-me-please"
+max_rate: 10000
+masscan_path: "/usr/bin/masscan"

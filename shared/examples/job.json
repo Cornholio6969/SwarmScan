@@ -1,0 +1,7 @@
+{
+  "name": "Test scan",
+  "target_cidrs": ["192.168.1.0/24"],
+  "ports": "80,443,25565",
+  "chunk_size": 24,
+  "global_rate": 10000
+}

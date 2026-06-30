@@ -1,0 +1,2 @@
+# Add CIDRs or notes for networks that must not be scanned.
+# Enforcement hooks can be layered on top of controller job validation.
