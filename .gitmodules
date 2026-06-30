@@ -1,0 +1,3 @@
+[submodule "third_party/masscan"]
+	path = third_party/masscan
+	url = https://github.com/robertdavidgraham/masscan.git
